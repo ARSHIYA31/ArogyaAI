@@ -1,0 +1,15 @@
+age_group,vaccine_name,dose
+0-1 year,BCG,Birth dose
+0-1 year,OPV,OPV-0 (Birth)
+0-1 year,OPV,OPV-1
+0-1 year,DPT,DPT-1
+0-1 year,HepB,HepB-1
+0-1 year,HepB,HepB-2
+1-2 years,MMR,MMR-1
+1-2 years,DPT,Booster-1
+1-2 years,OPV,Booster
+5 years,DPT,Booster-2
+10 years,Td,Booster
+16 years,Td,Booster
+Pregnant Women,TT,TT-1
+Pregnant Women,TT,TT-2
